@@ -11,9 +11,9 @@ git init
 git remote add master https://github.com/Benike08/szoftteszt_baukobence_1214.git
 git add .
 git commit -m "minden"
-git push
 git add .
 git commit -m "kész"
+git push 
 
 
 4. feladat
