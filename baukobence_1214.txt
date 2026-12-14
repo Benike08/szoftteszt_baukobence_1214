@@ -1,0 +1,19 @@
+1. Feladat
+Github: felhő alapú git szolgáltatás, ami a csoportmunkát és verziókezelést segíti
+Figma: grafikus interfészek megtervezése
+Adobe XD: szintén UI tervezésre való
+Flowgorithm: folyamatábrák rajzolása - egyszerűbb programszerkezeteket rajz alapján le is programoz
+Discord: a csapatmunka koordinálása - a fejlesztés részekre bontása, 
+
+
+3. Feladat
+git init
+git remote add master https://github.com/Benike08/szoftteszt_baukobence_1214.git
+
+
+
+4. feladat
+Az XP modell az agilis szoftverfejlesztés elveire épül.
+Fontos a megrendelővel való kapcsolattartás, ezzel a lehető legoptimálisabb fejlesztési folyamat tartása.
+Az egyszerűségre törekszik, felesleges funkciókat nem készítenek a szoftverhez, ezzel gyorsítva a fejlesztést.
+
