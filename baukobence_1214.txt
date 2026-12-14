@@ -9,11 +9,24 @@ Discord: a csapatmunka koordinálása - a fejlesztés részekre bontása,
 3. Feladat
 git init
 git remote add master https://github.com/Benike08/szoftteszt_baukobence_1214.git
-
+git add .
+git commit -m "minden"
+git push
+git add .
+git commit -m "kész"
 
 
 4. feladat
 Az XP modell az agilis szoftverfejlesztés elveire épül.
 Fontos a megrendelővel való kapcsolattartás, ezzel a lehető legoptimálisabb fejlesztési folyamat tartása.
 Az egyszerűségre törekszik, felesleges funkciókat nem készítenek a szoftverhez, ezzel gyorsítva a fejlesztést.
+Tesztvezérelt fejlesztés (TDD) jellemzi.
+Gyakori a páros programozás (egyik programoz - szintaktika, másik tervez - szemantika)
 
+5.feladat
+Stakeholders - "cápák" - befektetők: a projetket finanszírozzák
+Product owner - a tulajdonos, a megrendelői igények képviselője
+Scrum master - a fejlesztést koordináló ember, az összehangolt működést segíti, tanácsokkal próbálja a csapatok munkáját segíteni
+Csapat - részfolyamatokra, feladatokra specializálódott 6-9 fős csapatok (programozók, tesztelők, designerek)
+
+A scrum lényege a folyamatos kommunikáció - ezt támasztják alá a napi scrum-ok (10-15 perces meetingek), a sprint review-k (egy adott munkafolyamat, sprint befejezését követő egyeztetés) és sprint visszatekintések.
